@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}  
+body{
+    background-color:#a28089 ;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.father{
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.father h1{
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    padding: 15px;
+}
+.father h2{
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    padding: 15px;
+}
+
+input{
+  padding: 0.7rem 1.3rem;
+  font-size: 0.8rem;
+  width: 100%;
+  max-width: 250px;
+  border: none;
+  border-radius: 2rem;
+  padding: 10px 20px;
+}
+
+button{
+    padding: 0.7rem 1.2rem;
+    margin-left: 20px;
+    font-size: 1rem;
+
+    width: 100%;
+    max-width: 200px;
+
+    transition: 0.2s;
+
+    background-color: #fff685;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 2rem;
+    box-shadow: 0 0 20px #fff685;
+}
+button:active{
+    transform: scale(0.98);
+}
